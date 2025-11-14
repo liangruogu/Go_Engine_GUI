@@ -175,7 +175,6 @@ class GoPlayer:
                     continue
 
                 elif data["type"] == "your_turn":
-                    print(f"[DEBUG] 收到your_turn消息: {data}")
                     # 轮到我方下棋
                     # 如果消息中包含game_id，则更新本地game_id（处理新游戏的情况）
                     if "game_id" in data and data["game_id"] != self.game_id:
